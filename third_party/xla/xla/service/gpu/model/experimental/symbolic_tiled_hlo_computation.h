@@ -24,9 +24,9 @@ limitations under the License.
 
 #include "llvm/ADT/ArrayRef.h"
 #include "mlir/IR/MLIRContext.h"
+#include "xla/backends/gpu/cost_model/experimental/symbolic_tiled_hlo.h"
+#include "xla/backends/gpu/cost_model/experimental/tiling_space.h"
 #include "xla/hlo/utils/hlo_traversal.h"
-#include "xla/service/gpu/model/experimental/symbolic_tiled_hlo.h"
-#include "xla/service/gpu/model/experimental/tiling_space.h"
 #include "xla/service/instruction_fusion.h"
 
 namespace xla::gpu::experimental {

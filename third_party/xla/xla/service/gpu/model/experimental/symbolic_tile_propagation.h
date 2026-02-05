@@ -21,9 +21,9 @@ limitations under the License.
 #include <string>
 
 #include "llvm/ADT/SmallVector.h"
+#include "xla/backends/gpu/cost_model/experimental/symbolic_tile.h"
+#include "xla/backends/gpu/cost_model/experimental/tiling_space.h"
 #include "xla/hlo/ir/hlo_instruction.h"
-#include "xla/service/gpu/model/experimental/symbolic_tile.h"
-#include "xla/service/gpu/model/experimental/tiling_space.h"
 
 namespace xla::gpu::experimental {
 

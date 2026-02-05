@@ -22,8 +22,8 @@ limitations under the License.
 
 #include "absl/strings/string_view.h"
 #include "llvm/ADT/SmallVector.h"
+#include "xla/backends/gpu/cost_model/experimental/symbolic_tile.h"
 #include "xla/hlo/ir/hlo_instruction.h"
-#include "xla/service/gpu/model/experimental/symbolic_tile.h"
 
 namespace xla::gpu::experimental {
 

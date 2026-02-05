@@ -21,9 +21,9 @@ limitations under the License.
 #include <gmock/gmock.h>
 #include "absl/types/span.h"
 #include "mlir/IR/MLIRContext.h"
+#include "xla/backends/gpu/cost_model/experimental/symbolic_tile.h"
+#include "xla/backends/gpu/cost_model/experimental/tiling_space.h"
 #include "xla/hlo/analysis/indexing_test_utils.h"
-#include "xla/service/gpu/model/experimental/symbolic_tile.h"
-#include "xla/service/gpu/model/experimental/tiling_space.h"
 
 namespace xla::gpu::experimental {
 
