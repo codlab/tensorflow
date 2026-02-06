@@ -748,6 +748,13 @@ cc_library(
     hdrs = [
         "utils/low_bit_utils.h",
     ],
+    deps = [
+        "@com_google_absl//absl/functional:function_ref",
+        "@com_google_absl//absl/status",
+        "@com_google_absl//absl/strings:string_view",
+        "@llvm-project//llvm:Support",
+        "@llvm-project//mlir:Support",
+    ],
 )
 
 cc_library(
