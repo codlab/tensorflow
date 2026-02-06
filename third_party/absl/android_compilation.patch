@@ -11,7 +11,9 @@ index 4c5ad075..a3ae207a 100644
          "include/cctz/zone_info_source.h",
      ],
      linkopts = select({
-+        "@platforms//os:android": [],
-         "@platforms//os:osx": ["-Wl,-framework,CoreFoundation"],
-         "@platforms//os:ios": ["-Wl,-framework,CoreFoundation"],
+-        "@platforms//os:osx": ["-Wl,-framework,CoreFoundation"],
+-        "@platforms//os:ios": ["-Wl,-framework,CoreFoundation"],
++        "@platforms//os:android": ["-framework-android-invalid"],
++        "@platforms//os:osx": ["-Wl,-framework,CoreFoundation2"],
++        "@platforms//os:ios": ["-Wl,-framework,CoreFoundation3"],
          "//conditions:default": [],
