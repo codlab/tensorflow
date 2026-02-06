@@ -13,7 +13,6 @@ index 4c5ad075..a3ae207a 100644
      linkopts = select({
 -        "@platforms//os:osx": ["-Wl,-framework,CoreFoundation"],
 -        "@platforms//os:ios": ["-Wl,-framework,CoreFoundation"],
-+        "@platforms//os:android": ["-framework-android-invalid"],
-+        "@platforms//os:osx": ["-Wl,-framework,CoreFoundation2"],
++        "@platforms//os:android": fail("CoreFoundation linkopts must not be used on Android"),+        "@platforms//os:osx": ["-Wl,-framework,CoreFoundation2"],
 +        "@platforms//os:ios": ["-Wl,-framework,CoreFoundation3"],
          "//conditions:default": [],
