@@ -14,6 +14,6 @@ index 4c5ad075..a3ae207a 100644
 -        "@platforms//os:osx": ["-Wl,-framework,CoreFoundation"],
 -        "@platforms//os:ios": ["-Wl,-framework,CoreFoundation"],
 +        "@platforms//os:android": [],
-+        "@platforms//os:osx": ["-Wl,-framework,CoreFoundation2"],
++        "@bazel_tools//src/conditions:darwin": ["-Wl,-framework,CoreFoundation2"],
 +        "@platforms//os:ios": ["-Wl,-framework,CoreFoundation3"],
          "//conditions:default": [],
